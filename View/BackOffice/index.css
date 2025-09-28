@@ -1,0 +1,378 @@
+  /* Search Bar */
+    #searchInput {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #333;
+      border-radius: 5px;
+      background-color: #1e1e1e;
+      color: #fff;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    body.light-mode #searchInput {
+      background-color: #fff;
+      color: #000;
+      border: 1px solid #ddd;
+    }
+
+    #searchInput:focus {
+      border-color: #16a085;
+      outline: none;
+    }
+
+    body.light-mode #searchInput:focus {
+      border-color: #1abc9c;
+    }
+
+    /* Default Dark Mode */
+    body {
+      display: flex;
+      min-height: 100vh;
+      background-color: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.light-mode {
+      background-color: #f4f4f4;
+      color: #000;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background-color: #121212;
+      padding: 20px 0;
+      display: flex;
+      flex-direction: column;
+      transition: background-color 0.3s ease;
+    }
+
+    body.light-mode .sidebar {
+      background-color: #fff;
+    }
+
+    .sidebar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin: 5px 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.light-mode .sidebar a {
+      color: #000;
+    }
+
+    .sidebar a.active {
+      background-color: #16a085;
+    }
+
+    body.light-mode .sidebar a.active {
+      background-color: #1abc9c;
+    }
+
+    /* Main Content */
+    .main-content {
+      flex: 1;
+      padding: 20px;
+    }
+
+    /* Sections */
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background-color: #222;
+      color: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.light-mode table {
+      background-color: #f9f9f9;
+      color: #000;
+    }
+
+    table th,
+    table td {
+      padding: 10px;
+      border: 1px solid #333;
+      text-align: left;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.light-mode table th,
+    body.light-mode table td {
+      border: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #16a085;
+      color: #fff;
+    }
+
+    body.light-mode table th {
+      background-color: #1abc9c;
+      color: #fff;
+    }
+
+    /* Inputs in Table */
+    table input[type="text"],
+    table input[type="email"] {
+      width: calc(100% - 20px);
+      padding: 8px 10px;
+      background-color: #121212;
+      color: #fff;
+      border: 1px solid #444;
+      border-radius: 4px;
+      max-width: 300px;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    body.light-mode table input[type="text"],
+    body.light-mode table input[type="email"] {
+      background-color: #fff;
+      color: #000;
+      border: 1px solid #ddd;
+    }
+
+    table input[type="text"]:focus,
+    table input[type="email"]:focus {
+      border-color: #16a085;
+      outline: none;
+    }
+
+    /* Buttons */
+    button {
+      padding: 5px 10px;
+      background-color: #e74c3c;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #c0392b;
+    }
+
+    body.light-mode button {
+      background-color: #3498db;
+      color: #fff;
+    }
+
+    body.light-mode button:hover {
+      background-color: #2980b9;
+    }
+
+    /* Add User Form */
+    form.add-user {
+      margin-top: 20px;
+      background-color: #121212;
+      padding: 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+
+    body.light-mode form.add-user {
+      background-color: #fff;
+    }
+
+    form.add-user input,
+    form.add-user select,
+    form.add-user button {
+      margin: 10px 0;
+      padding: 10px;
+      width: calc(100% - 20px);
+      max-width: 500px;
+      border-radius: 5px;
+      border: 1px solid #333;
+      background-color: #222;
+      color: #fff;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    body.light-mode form.add-user input,
+    body.light-mode form.add-user select,
+    body.light-mode form.add-user button {
+      background-color: #fff;
+      color: #000;
+      border: 1px solid #ddd;
+    }
+
+    form.add-user button {
+      background-color: #16a085;
+    }
+
+    body.light-mode form.add-user button {
+      background-color: #1abc9c;
+    }
+
+    form.add-user button:hover {
+      background-color: #13a57b;
+    }
+
+    body.light-mode form.add-user button:hover {
+      background-color: #119973;
+    }
+
+    /* Sortable Table Headers */
+    table th {
+      cursor: pointer;
+      position: relative;
+      padding-right: 20px;
+    }
+
+    table th::after {
+      content: "⬍";
+      position: absolute;
+      right: 10px;
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    table th.sorted-asc::after {
+      content: "⬆";
+      color: #16a085;
+    }
+
+    table th.sorted-desc::after {
+      content: "⬇";
+      color: #16a085;
+    }
+
+    body.light-mode table th::after {
+      color: #ccc;
+    }
+
+    body.light-mode table th.sorted-asc::after,
+    body.light-mode table th.sorted-desc::after {
+      color: #1abc9c;
+    }
+
+    /* Profile Container */
+    .profile-container {
+      background: #121212;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+      padding: 30px;
+      width: 100%;
+      max-width: 500px;
+      margin: 20px auto;
+      transition: background-color 0.3s ease;
+    }
+
+    body.light-mode .profile-container {
+      background: #fff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-container h1 {
+      color: #16a085;
+    }
+
+    body.light-mode .profile-container h1 {
+      color: #1abc9c;
+    }
+
+    /* Labels */
+    label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    body.light-mode label {
+      color: #000;
+    }
+
+    /* Inputs */
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: calc(100% - 20px);
+      max-width: 500px;
+      padding: 10px 15px;
+      margin-bottom: 20px;
+      border: 1px solid #333;
+      border-radius: 8px;
+      background: #1e1e1e;
+      color: #fff;
+      transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.light-mode input[type="text"],
+    body.light-mode input[type="email"],
+    body.light-mode input[type="password"] {
+      background: #fff;
+      color: #000;
+      border: 1px solid #ddd;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: #16a085;
+    }
+
+    body.light-mode input[type="text"]:focus,
+    body.light-mode input[type="email"]:focus,
+    body.light-mode input[type="password"]:focus {
+      border-color: #1abc9c;
+    }
+
+    /* Submit Button */
+    button[type="submit"] {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #16a085, #13a57b);
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    body.light-mode button[type="submit"] {
+      background: linear-gradient(135deg, #1abc9c, #16a085);
+    }
+
+    button[type="submit"]:hover {
+      transform: translateY(-2px);
+    }
+
+    .alert {
+      background-color: #e74c3c;
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    body.light-mode .alert {
+      background-color: #3498db;
+      color: #fff;
+    }
+  

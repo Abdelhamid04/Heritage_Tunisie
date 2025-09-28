@@ -1,0 +1,285 @@
+/* Style général */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* En-tête */
+.header {
+  background-color: #34495e;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  border-bottom: 4px solid #2c3e50;
+}
+
+/* Barre latérale */
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #2980b9;
+  color: #fff;
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 60px;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.profile-name {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin-bottom: 15px;
+}
+
+.menu a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 1.1em;
+  display: block;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+}
+
+.menu a:hover, .menu a.active {
+  background-color: #2980b9;
+  border-radius: 5px;
+}
+
+/* Contenu principal */
+.content {
+  margin-left: 250px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* Section dashboard */
+.stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.stat-box {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.stat-icon {
+  font-size: 4em;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.stat-box h2 {
+  margin: 10px 0;
+  font-size: 1.5em;
+  color: #2c3e50;
+}
+
+.stat-box p {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* Formulaires */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  font-size: 1.2em;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  align-self: flex-start;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1.1em;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #2980b9;
+}
+
+button[type="submit"] {
+  background-color: #2980b9;
+  color: white;
+  padding: 14px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+button[type="submit"]:hover {
+  background-color: #1f5d80;
+}
+
+button[type="submit"]:active {
+  background-color: #1b4f6f;
+}
+
+form .form-group {
+  width: 100%;
+}
+
+form .form-group:last-child {
+  margin-bottom: 0;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Tableau des événements */
+table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td {
+  border: 1px solid #ccc;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #ecf0f1;
+  font-size: 1.1em;
+  color: #34495e;
+}
+
+td {
+  font-size: 1em;
+  color: #34495e;
+}
+
+button {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c0392b;
+}
+
+button:active {
+  background-color: #b03a2e;
+}
+
+.action-links a {
+  color: #3498db;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.action-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+    padding: 15px;
+  }
+
+  .content {
+    margin-left: 0;
+    padding: 10px;
+  }
+
+  form {
+    padding: 15px;
+  }
+
+  input[type="text"],
+  input[type="date"],
+  input[type="number"],
+  button[type="submit"] {
+    font-size: 1em;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .stat-box {
+    margin-bottom: 20px;
+  }
+}
